@@ -108,8 +108,8 @@ export default function ContactPage() {
           </div>
         </div>
 
-        {/* Form + map */}
-        <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-2 lg:gap-8">
+        {/* Enquiry form */}
+        <div className="mx-auto mt-8 max-w-3xl">
           <div className="card p-6 sm:p-10">
             {successRef ? (
               <div className="space-y-4 py-12 text-center">
@@ -211,16 +211,6 @@ export default function ContactPage() {
                 </button>
               </form>
             )}
-          </div>
-
-          <div className="media-frame min-h-[22rem] lg:min-h-full">
-            <iframe
-              title="Galaxy Heritage World location map"
-              src="https://maps.google.com/maps?q=galaxy%20holiday%20world&t=m&z=9&output=embed&iwloc=near"
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              className="absolute inset-0 h-full w-full border-0"
-            />
           </div>
         </div>
       </div>
